@@ -15,9 +15,7 @@ const app = express();
 export const corsOptions = {
   origin: [
     "http://localhost:6093",
-    "http://10.0.10.112:6093",
-    "http://172.27.112.1:6093",
-   // "http://206.162.244.146:6093",
+    "http://206.162.244.146:6093",
   ],
   methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
   allowedHeaders: ["Content-Type", "Authorization"],
